@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MELIS — бренд одежды</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- ЭКРАН 1: Главный -->
+    <section class="screen hero">
+        <header class="header">
+            <span class="logo-small">MELIS</span>
+            <nav class="nav">
+                <a href="#catalog">Каталог</a>
+                <a href="#delivery">Доставка</a>
+                <a href="#contacts">Контакты</a>
+            </nav>
+        </header>
+
+        <div class="hero-content">
+            <div class="hero-left">
+                <h1 class="brand-title">MELIS</h1>
+                <p class="brand-subtitle">streetwear / y2k бренд одежды</p>
+                <div class="hero-buttons">
+                    <a href="#catalog" class="btn btn-primary">КАТАЛОГ</a>
+                    <a href="#delivery" class="btn btn-secondary">ДОСТАВКА</a>
+                </div>
+                <div class="hero-tags">
+                    <span>Лимитированный дроп</span>
+                    <span>•</span>
+                    <span>Доставка ~1 час по городу</span>
+                </div>
+            </div>
+
+            <div class="hero-right">
+                <div class="hero-card">
+                    <img src="image.png" class="hoodie" alt="Зип-худи MELIS">
+                    <div class="hero-card-info">
+                        <span>01 — Зип-худи</span>
+                        <strong>52 000 ₽</strong>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ЭКРАН 2: Каталог и цены -->
+    <section id="catalog" class="screen">
+        <div class="top-bar">
+            <h2 class="section-title">Каталог</h2>
+            <span class="logo-small">Melis</span>
+        </div>
+
+        <div class="cards-grid">
+            <div class="card-item">
+                <span class="item-number">01 — Зип-худи</span>
+                <div class="card-box">
+                    <img src="image.png" class="card-img" alt="Зип-худи">
+                </div>
+                <div class="card-bottom">
+                    <span class="price-tag">52 000 ₽</span>
+                    <a href="#delivery" class="buy-btn">Заказать</a>
+                </div>
+            </div>
+
+            <div class="card-item">
+                <span class="item-number">02 — Футболка</span>
+                <div class="card-box">
+                    <img src="fut.png" class="card-img" alt="Футболка">
+                </div>
+                <div class="card-bottom">
+                    <span class="price-tag">22 000 ₽</span>
+                    <a href="#delivery" class="buy-btn">Заказать</a>
+                </div>
+            </div>
+
+            <div class="card-item">
+                <span class="item-number">03 — Худи белое</span>
+                <div class="card-box">
+                    <img src="hod.png" class="card-img" alt="Худи белое">
+                </div>
+                <div class="card-bottom">
+                    <span class="price-tag">67 000 ₽</span>
+                    <a href="#delivery" class="buy-btn">Заказать</a>
+                </div>
+            </div>
+
+            <div class="card-item">
+                <span class="item-number">04 — Игрушка</span>
+                <div class="card-box">
+                    <img src="igra.png" class="card-img" alt="Игрушка">
+                </div>
+                <div class="card-bottom">
+                    <span class="price-tag">9 999 ₽</span>
+                    <a href="#delivery" class="buy-btn">Заказать</a>
+                </div>
+            </div>
+        </div>
+
+        <footer class="screen-footer">
+            <span>streetwear / y2k</span>
+            <span>Melis</span>
+        </footer>
+    </section>
+
+    <!-- ЭКРАН 3: Доставка и Контакты -->
+    <section id="delivery" class="screen">
+        <div class="top-bar">
+            <h2 class="section-title">Доставка и контакты</h2>
+            <span class="logo-small">Melis</span>
+        </div>
+
+        <div class="delivery-content">
+            <div class="map-box">
+                <img src="delivery.png" class="map-img" alt="Карта доставки">
+            </div>
+
+            <div class="delivery-info">
+                <h3>Отследить заказ</h3>
+                <p class="hint">Например: 4fgHij87jkvb</p>
+                <div class="track-form">
+                    <input type="text" id="trackInput" class="track-input" placeholder="Введите трек-номер">
+                    <button type="button" onclick="checkTrack()" class="btn btn-primary">Track</button>
+                </div>
+                <p id="trackResult" class="track-result"></p>
+            </div>
+
+            <div id="contacts" class="contacts-block">
+                <h3>Связь с нами</h3>
+                <div class="contact-item">
+                    <i class="fa-solid fa-location-dot"></i>
+                    <div>
+                        <p class="contact-label">Адрес</p>
+                        <p>г. Кемерово, Советский проспект, 42</p>
+                    </div>
+                </div>
+                <div class="contact-item">
+                    <i class="fa-solid fa-phone"></i>
+                    <div>
+                        <p class="contact-label">Телефон</p>
+                        <p>+7 (999) 123-45-67</p>
+                    </div>
+                </div>
+                <div class="contact-item">
+                    <i class="fa-solid fa-envelope"></i>
+                    <div>
+                        <p class="contact-label">Email</p>
+                        <p>support@melis.ru</p>
+                    </div>
+                </div>
+                <div class="social-links">
+                    <a href="#" class="social-icon"><i class="fa-brands fa-telegram"></i></a>
+                    <a href="#" class="social-icon"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#" class="social-icon"><i class="fa-brands fa-vk"></i></a>
+                </div>
+            </div>
+        </div>
+
+        <footer class="screen-footer">
+            <span>© 2026 MELIS. Все права защищены</span>
+            <span>Кемерово, Россия</span>
+        </footer>
+    </section>
+
+    <script>
+        function checkTrack() {
+            const val = document.getElementById('trackInput').value.trim();
+            const res = document.getElementById('trackResult');
+            if (!val) {
+                res.textContent = 'Введите номер заказа';
+                return;
+            }
+            res.textContent = 'Заказ ' + val + ': в пути, доставка ~1 час';
+        }
+    </script>
+
+</body>
+</html>
